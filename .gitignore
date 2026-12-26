@@ -1,0 +1,20 @@
+﻿
+# Build folders
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.cache
+
+# Test results
+TestResults/
+
+# NuGet packages
+packages/
+
+# Temporary files
+*.tmp
+*.log
